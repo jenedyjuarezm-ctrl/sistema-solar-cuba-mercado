@@ -29,7 +29,7 @@ def limpiar_nasa():
 
     # Unir
     df_nasa = irr.merge(temp, on=['anio', 'mes']).merge(hum, on=['anio', 'mes'])
-    df_nasa.to_parquet(OUT_DIR / "nasa_power_limpio.parquet", index=False)
+    df_nasa.to_csv(OUT_DIR / "nasa_power_limpio.csv", index=False)
     print("OK NASA POWER guardado.")
 
 if __name__ == "__main__":
